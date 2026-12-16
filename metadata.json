@@ -1,0 +1,6 @@
+{
+  "name": "PORTAL PERTEMUAN BIRO OSDM KP2MI",
+  "description": "Portal satu pintu jadwal Zoom meeting, tautan pertemuan, dan presensi digital Biro Organisasi dan Sumber Daya Manusia Kementerian Pelindungan Pekerja Migran Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
